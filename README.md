@@ -9,7 +9,7 @@ NoteTaker records and transcribes your meetings on your Mac. It needs a Mac with
 3. Review the Microphone, Notifications and System Audio Recording prompts. For system audio, go to System Settings → Privacy & Security → Screen & System Audio Recording → System Audio Recording Only, then quit NoteTaker from its menu and open it again. Audio permissions alone do not turn on automatic recording.
 4. Sign in with your Darkroom Google account when the browser opens, or close the tab to skip calendar setup.
 5. Choose Start Recording from the menu to record manually. To detect calls instead, turn on Record calls automatically in Settings → Recording. It starts off unless you saved a choice. Any app or website using the microphone can start a recording immediately, including new apps and sites, unless you exclude the app or browser. Recordings include the microphone and all audio your Mac plays, even sounds from excluded apps.
-6. On an automatically recorded Aside call, macOS may ask whether NoteTaker can control Aside to match the call to its calendar event.
+6. On the first automatically recorded call in Aside, Chrome or Safari, macOS may ask whether NoteTaker can control that browser to match the call to its calendar event.
 
 ## Updates
 
